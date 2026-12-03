@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+data/sipenting.db
+data/sipenting.db-shm
+data/sipenting.db-wal
